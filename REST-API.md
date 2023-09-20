@@ -1,5 +1,6 @@
 ## REST API
 The PrintWatch Bed Segmentation AI can be used via the external REST API. The API requests must be routed to the main server url at: **https://octoprint.printpal.io**. Use the endpoints below to make your requests. 
+
 Example request url + endpoint: **https://octoprint.printpal.io/api/v2/segment**
 
 ***
