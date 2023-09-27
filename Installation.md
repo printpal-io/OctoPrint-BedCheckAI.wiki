@@ -14,6 +14,7 @@ Once installed, restart OctoPrint.
 **Camera Orientation**
 
 The print bed must be in the middle point of the camera frame. Below is an example of the print bed being in the correct position:
+
 ![Bed Preview](https://raw.githubusercontent.com/printpal-io/OctoPrint-BedCheckAI/main/extras/images/preview-bed.jpg)
 
 The red point in the image is the center point of the camera's frame. For best results, ensure the center point of the camera frame is close to the center of the print bed.
