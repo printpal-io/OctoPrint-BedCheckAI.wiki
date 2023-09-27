@@ -11,6 +11,15 @@ Once installed, restart OctoPrint.
   2. Enter the correct **snapshot** URL for your setup. Verify the snapshot URL is correct by entering it into the browser and ensuring it returns the still image of the current frame, not the live feed.
   3. Set the rest of your settings accordingly. Visit [https://app.printpal.io](https://app.printpal.io) and register an account to get your Free API key and provides unlimited usage. The Detection Threshold is set to a default of 0.05. Determine the right threshold in the next steps.
 
+**Camera Orientation**
+
+The print bed must be in the middle point of the camera frame. Below is an example of the print bed being in the correct position:
+![Bed Preview](https://raw.githubusercontent.com/printpal-io/OctoPrint-BedCheckAI/main/extras/images/preview-bed.jpg)
+
+The red point in the image is the center point of the camera's frame. For best results, ensure the center point of the camera frame is close to the center of the print bed.
+
+Failure to center the camera on the printer's bed will result in the wrong item being "snapped" onto and detected. 
+
 **Threshold Setup**
 
 The Threshold is the value at which the bed will be classified as `CLEAR vs NOT CLEAR`.
