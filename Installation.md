@@ -1,5 +1,7 @@
 ## Installation
 
+Watch the [QuickStart Video here!](https://www.youtube.com/watch?v=QYbQ0HupWe4)
+
 To install this plugin in OctoPrint, open the web interface, go to `Settings -> Plugin Manager -> + Get More` and enter "BedCheckAI" into the Search.
 Then click the "Install" button on the right side of the "BedCheckAI" plugin.
 
